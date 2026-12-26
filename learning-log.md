@@ -20,3 +20,13 @@ This file tracks my weekly progress in Data Science.
 ---
 
 More updates coming soon! 🚀
+
+
+## Git & Python Environment Setup
+
+- Installed Git and configured GitHub.
+- Cloned my first GitHub repository.
+- Installed Anaconda Distribution.
+- Created a dedicated Python environment for Data Science.
+- Installed essential Data Science libraries.
+- Configured Jupyter Notebook with the data-science environment.
